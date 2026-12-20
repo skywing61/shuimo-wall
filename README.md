@@ -1,12 +1,12 @@
 # shuimo-wall · 水墨撈金魚
 
-把牆面變成一方宣紙池塘。投影機加一顆 Webcam，孩子伸手在牆上一揮，就能撈起工筆金魚、捕捉蝴蝶。
+把牆面變成一方宣紙池塘。一台投影機加一台筆電（用內建鏡頭就行），孩子伸手在牆上一揮，就能撈起工筆金魚、捕捉蝴蝶。
 
 **一個 HTML 檔、免安裝、免建置**：用瀏覽器打開就能玩，滑鼠、觸控、鏡頭手勢都可以。
 
 ![在投影牆上抓蝴蝶](docs/demo-butterfly.gif)
 
-> *An ink-wash interactive projection game. Point a projector and a webcam at a wall, and kids scoop goldfish or catch butterflies with their bare hands. Single HTML file, no install, runs in the browser with MediaPipe hand tracking.*
+> *An ink-wash interactive projection game. All you need is a projector and a laptop with its built-in camera: kids scoop goldfish or catch butterflies with their bare hands. Single HTML file, no install, runs in the browser with MediaPipe hand tracking.*
 
 ---
 
@@ -26,7 +26,7 @@
 ## 特色
 
 - **水墨工筆畫風**：宣紙纖維、荷葉露珠、龍睛蝶尾金魚與博物誌蝴蝶，全部由程式即時繪製，沒有使用任何圖片素材。
-- **用手就能玩**：Webcam 追蹤手部，揮手或在目標上停一下都算撈到，不必拿任何道具。
+- **用手就能玩**：用筆電內建鏡頭追蹤手部，揮手或在目標上停一下都算撈到，不必拿任何道具。
 - **四點投影校正**：依序把手掌貼在牆上四個發亮的圓圈，就能把鏡頭畫面對齊到投影畫面，鏡頭擺斜也沒關係。
 - **流暢不卡頓**：手部辨識在背景執行緒（Web Worker）執行，不佔用畫面繪製的時間。
 - **即時合成音樂**：古箏與笛聲的五聲音階配樂、水聲、風聲、鳥鳴，全部用 Web Audio 即時產生，沒有任何音檔。
@@ -71,13 +71,14 @@
 **需要的器材**
 
 - 投影機（或大螢幕、電視）
-- 筆電或桌機
-- USB Webcam（筆電內建鏡頭也可以，但通常拍不到牆面）
+- 有內建鏡頭的筆電
+
+不需要另外買鏡頭。如果用桌機，或筆電不好擺，也可以改接 USB Webcam。
 
 **擺放建議**
 
 1. 投影機把畫面投在淺色牆面上，孩子站在牆前伸手可及的地方。
-2. Webcam 架高在孩子頭頂上方，或放在投影機旁邊斜拍，確保整個投影畫面都在鏡頭裡。
+2. 筆電放在投影機旁邊，螢幕朝向牆面，讓內建鏡頭拍到整個投影畫面；斜著拍也可以，校正時會對齊。
 3. 牆面反光太強時，在設定裡調高「宣紙柔光」，或用鏡頭附的軟體關掉自動曝光。
 
 **第一次校正**
@@ -115,7 +116,7 @@
 
 | 設定 | 說明 |
 |---|---|
-| 鏡頭 | 有多顆 Webcam 時選擇要用哪一顆 |
+| 鏡頭 | 有多顆鏡頭時選擇要用哪一顆 |
 | 鏡頭解析度 | 1280×720 適合遠距離、手比較小的情況；電腦較舊可改 854×480 或 640×360 |
 | 追蹤濾波 | 平衡（推薦）／高穩（牆面反光強時）／極速跟手 |
 | 揮手靈敏度 | 數字越大，輕輕揮手就算撈 |
@@ -140,7 +141,7 @@
 |---|---|
 | 鏡頭打不開 | 確認瀏覽器網址列的鏡頭權限是「允許」；關掉視訊會議等佔用鏡頭的程式；改用線上版或 localhost 開啟 |
 | 手的位置對不準 | 按 <kbd>C</kbd> 重新校正，確認校正時手掌完整貼在圓圈裡 |
-| 常常偵測不到手 | 調高「宣紙柔光」或降低鏡頭曝光；Webcam 盡量正對牆面、避開投影機直射 |
+| 常常偵測不到手 | 調高「宣紙柔光」或降低鏡頭曝光；鏡頭盡量正對牆面、避開投影機直射 |
 | 畫面卡頓 | 按 <kbd>O</kbd> 看「辨識」後面是否寫著（背景）；改用較低的鏡頭解析度 |
 | 揮手太敏感或不夠敏感 | 用 <kbd>[</kbd> / <kbd>]</kbd> 即時調整 |
 

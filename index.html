@@ -117,7 +117,7 @@ body.handplay #c{cursor:none}
     <button id="playMouse" class="pri">開始玩</button>
     <button id="playCam">用鏡頭玩</button>
   </div>
-  <p class="hint">開始玩：滑鼠或觸控點金魚、蝴蝶即可撈取。<br>用鏡頭玩：筆電接投影機與 Webcam，孩子在牆上用手拍。</p>
+  <p class="hint">開始玩：滑鼠或觸控點金魚、蝴蝶即可撈取。<br>用鏡頭玩：筆電接上投影機，用內建鏡頭對著牆面，孩子在牆上用手拍。</p>
   <div class="opts">
     <span>每回合</span>
     <div class="seg" id="len"><button data-v="30">30 秒</button><button data-v="60">60 秒</button><button data-v="90">90 秒</button></div>
@@ -178,7 +178,7 @@ body.handplay #c{cursor:none}
     <li>首次開啟鏡頭需連網下載 MediaPipe 手部辨識模型（系統會自動嘗試多組備援節點）。</li>
     <li>若在 <code>file://</code> 下遭瀏覽器安全性擋下，才需要在此資料夾執行 <code>python3 -m http.server 8000</code> 後開 <code>http://localhost:8000/</code>。</li>
   </ol>
-  <p class="hint">架設建議：Webcam 架高於孩童頭頂或置於投影機旁斜拍，並可在設定中微調「宣紙柔光」或鎖定鏡頭曝光。</p>
+  <p class="hint">架設建議：筆電放在投影機旁、螢幕朝向牆面，讓內建鏡頭拍到整個投影畫面，並可在設定中微調「宣紙柔光」或鎖定鏡頭曝光。</p>
   <div class="row"><button id="helpRetry" class="pri">再試一次</button><button id="helpBack">回選單</button></div>
 </section>
 
@@ -2366,7 +2366,7 @@ function camFail(e, model){
   const n = e?.name || '', m = e?.message || String(e || '');
   $('camErr').textContent = model ? '手部辨識模型載入失敗（鏡頭已正常開啟，但辨識引擎未啟動）。'
     : n === 'NotAllowedError' ? '瀏覽器沒有允許使用鏡頭，請檢查網址列鏡頭權限。'
-    : n === 'NotFoundError' || n === 'OverconstrainedError' ? '找不到鏡頭（或不支援所選解析度），請確認 Webcam 連線或在「投影與鏡頭設定」調整。'
+    : n === 'NotFoundError' || n === 'OverconstrainedError' ? '找不到鏡頭（或不支援所選解析度），請確認鏡頭已連接並啟用，或在「投影與鏡頭設定」調整。'
     : n === 'NotReadableError' ? '鏡頭被其他程式佔用了，請先關閉視訊會議或相機軟體。'
     : '這個頁面目前不允許使用鏡頭。';
   $('camDetail').textContent = (e?.stage ? `[${e.stage}] ` : '') + (n ? `${n}: ` : '') + m;
