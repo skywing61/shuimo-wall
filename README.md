@@ -48,7 +48,7 @@
 
 ### 線上玩（推薦）
 
-直接打開 **<https://skywing61.github.io/shuimo-wall-/>**，用 Chrome 或 Edge，瀏覽器詢問鏡頭權限時按「允許」。
+直接打開 **<https://skywing61.github.io/shuimo-wall/>**，用 Chrome 或 Edge，瀏覽器詢問鏡頭權限時按「允許」。
 
 > GitHub Pages 是 HTTPS 網址，鏡頭權限最不容易被擋。
 
