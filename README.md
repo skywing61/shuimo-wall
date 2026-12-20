@@ -4,7 +4,7 @@
 
 **一個 HTML 檔、免安裝、免建置**：用瀏覽器打開就能玩，滑鼠、觸控、鏡頭手勢都可以。
 
-![孩子在投影牆上撈金魚](docs/demo-goldfish.gif)
+![在投影牆上抓蝴蝶](docs/demo-butterfly.gif)
 
 > *An ink-wash interactive projection game. Point a projector and a webcam at a wall, and kids scoop goldfish or catch butterflies with their bare hands. Single HTML file, no install, runs in the browser with MediaPipe hand tracking.*
 
